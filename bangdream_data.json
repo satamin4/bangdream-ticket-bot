@@ -29,6 +29,12 @@
     "status": "ℹ️ イベント情報公開",
     "link": "https://bang-dream.com/events/ras-tour2027/"
   },
+  "https://bang-dream.com/events/megavegas2027/": {
+    "title": "MEGA VEGAS 2027",
+    "details": "ライブ / 開催日 / 2027年3月20日(土)・21日(日) / 場所 / ワールド記念ホール（神戸ポートアイランドホール） / 概要 / 3月21日(日) RAISE A SUILEN出演 / RAISE A SUILEN",
+    "status": "ℹ️ イベント情報公開",
+    "link": "https://bang-dream.com/events/megavegas2027/"
+  },
   "https://bang-dream.com/events/miyako_atelier/": {
     "title": "みやこのアトリエ",
     "details": "イベント / 開催日 / 2027年3月20日(土) / 場所 / 学校法人片柳学園　日本工学院専門学校　片柳記念ホール / 夢限大みゅーたいぷ",
@@ -112,12 +118,6 @@
     "details": "イベント / 開催日 / 2026年12月5日(土) / 場所 / duo MUSIC EXCHANGE / 夢限大みゅーたいぷ",
     "status": "ℹ️ イベント情報公開",
     "link": "https://bang-dream.com/events/yumemita_yunos_party_lv3/"
-  },
-  "https://bang-dream.com/events/evanescence_avemujica/": {
-    "title": "EVANESCENCE 2026 JAPAN",
-    "details": "ライブ / 開催日 / 2026年12月1日(火)・2日(水)・4日(金) / 場所 / SGC HALL ARIAKE、Zepp Osaka Bayside / 概要 / 12月1日(火)・2日(水)東京公演、4日(金)大阪公演 Ave Mujica出演 / Ave Mujica",
-    "status": "ℹ️ イベント情報公開",
-    "link": "https://bang-dream.com/events/evanescence_avemujica/"
   },
   "https://bang-dream.com/events/page/2/": {
     "title": "2",
